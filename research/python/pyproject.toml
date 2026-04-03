@@ -1,0 +1,30 @@
+[project]
+name = "radio-research"
+version = "0.1.0"
+description = "Scientific validation lane for radio-codec-wwwr."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "dspy",
+  "langchain",
+  "langsmith",
+  "numpy",
+  "python-dotenv",
+  "scipy",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
+[project.scripts]
+radio-research-profile-matrix = "radio_research.experiments.profile_matrix:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+

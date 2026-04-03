@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>stationd Admin</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body data-page="admin">
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">stationd Admin</p>
+        <h1>Small Operator Surface</h1>
+        <p class="lede">
+          The admin surface is intentionally plain. It prioritizes clear state, quick sharing, and cheap-device operability.
+        </p>
+      </header>
+
+      <section class="panel" aria-labelledby="runtime-title">
+        <div class="panel-head">
+          <h2 id="runtime-title">Runtime Indicators</h2>
+          <span id="air-state" class="pill">Loading</span>
+        </div>
+        <dl class="grid">
+          <div>
+            <dt>Station</dt>
+            <dd id="station-name">Loading</dd>
+          </div>
+          <div>
+            <dt>Privacy</dt>
+            <dd id="privacy-mode">Loading</dd>
+          </div>
+          <div>
+            <dt>Source</dt>
+            <dd id="active-source">Loading</dd>
+          </div>
+          <div>
+            <dt>Profile</dt>
+            <dd id="quality-profile">Loading</dd>
+          </div>
+          <div>
+            <dt>Listeners</dt>
+            <dd id="listener-count">Loading</dd>
+          </div>
+          <div>
+            <dt>Provenance</dt>
+            <dd id="provenance-path">Loading</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="panel" aria-labelledby="admin-rules-title">
+        <h2 id="admin-rules-title">Operating Rules</h2>
+        <ul class="checklist">
+          <li>One main binary</li>
+          <li>One clear admin page</li>
+          <li>One provenance ledger</li>
+          <li>One listener path that stays lightweight</li>
+        </ul>
+      </section>
+
+      <section class="panel" aria-labelledby="about-title">
+        <h2 id="about-title">Build And Provenance</h2>
+        <pre id="about-json" class="code-block" aria-live="polite">Loading</pre>
+      </section>
+    </main>
+  </body>
+</html>
+

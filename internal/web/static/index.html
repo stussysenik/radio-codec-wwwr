@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Radio Codec WWWR</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body data-page="listener">
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Phone Becomes The Radio</p>
+        <h1>Listen From Nearly Anything</h1>
+        <p class="lede">
+          This is the first compatibility-safe listener shell for <code>stationd</code>.
+          The final system will choose the best stream your device can handle without requiring an account or app install.
+        </p>
+      </header>
+
+      <section class="panel" aria-labelledby="status-title">
+        <div class="panel-head">
+          <h2 id="status-title">Station Status</h2>
+          <span id="air-state" class="pill">Loading</span>
+        </div>
+        <dl class="grid">
+          <div>
+            <dt>Station</dt>
+            <dd id="station-name">Loading</dd>
+          </div>
+          <div>
+            <dt>Privacy</dt>
+            <dd id="privacy-mode">Loading</dd>
+          </div>
+          <div>
+            <dt>Source</dt>
+            <dd id="active-source">Loading</dd>
+          </div>
+          <div>
+            <dt>Profile</dt>
+            <dd id="quality-profile">Loading</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="panel" aria-labelledby="promise-title">
+        <h2 id="promise-title">Core Promise</h2>
+        <ul class="checklist">
+          <li>No mandatory account</li>
+          <li>Browser first</li>
+          <li>Compatibility fallback for weaker devices</li>
+          <li>Accessible surfaces before heavy effects</li>
+        </ul>
+      </section>
+
+      <section class="panel" aria-labelledby="next-title">
+        <h2 id="next-title">Next Build Step</h2>
+        <p>
+          The next implementation slices are source adapters, discovery, live delivery, and compatibility streaming.
+        </p>
+        <p>
+          Operators can open the <a href="/admin">admin surface</a> to inspect the current runtime shape.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
+
